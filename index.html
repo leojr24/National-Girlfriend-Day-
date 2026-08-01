@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Azeneth ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Georgia", serif;
+}
+
+
+body{
+
+min-height:100vh;
+background:linear-gradient(135deg,#ffd7e8,#fff8fc,#ffc7df);
+color:#7a2850;
+overflow-x:hidden;
+
+}
+
+
+/* Sparkles */
+
+.sparkle{
+
+position:absolute;
+pointer-events:none;
+font-size:18px;
+animation:sparkleFade .8s forwards;
+
+}
+
+
+@keyframes sparkleFade{
+
+from{
+opacity:1;
+transform:scale(1);
+}
+
+to{
+opacity:0;
+transform:scale(0) translateY(-20px);
+}
+
+}
+
+
+
+/* Bow */
+
+.bow{
+
+position:fixed;
+top:25px;
+right:25px;
+font-size:55px;
+animation:bounce 3s infinite;
+z-index:5;
+
+}
+
+
+@keyframes bounce{
+
+50%{
+transform:translateY(-8px);
+}
+
+}
+
+
+
+/* Intro */
+
+#intro{
+
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:25px;
+
+}
+
+
+#intro h1{
+
+font-size:3rem;
+animation:fade 2s;
+
+}
+
+
+#intro p{
+
+font-size:1.3rem;
+margin-top:20px;
+animation:fade 3s;
+
+}
+
+
+
+button{
+
+margin-top:35px;
+padding:16px 35px;
+border:none;
+border-radius:50px;
+background:#ff76ad;
+color:white;
+font-size:1.1rem;
+cursor:pointer;
+box-shadow:0 10px 25px rgba(255,100,160,.35);
+transition:.3s;
+
+}
+
+
+button:hover{
+
+transform:scale(1.08);
+
+}
+
+
+
+/* Main */
+
+#main{
+
+display:none;
+padding:20px 15px;
+
+}
+
+
+.card{
+
+max-width:800px;
+margin:35px auto;
+background:rgba(255,255,255,.75);
+backdrop-filter:blur(12px);
+padding:35px;
+border-radius:30px;
+box-shadow:0 15px 35px rgba(120,40,90,.18);
+text-align:center;
+
+}
+
+
+
+h2{
+
+font-size:2.2rem;
+margin-bottom:25px;
+
+}
+
+
+.love{
+
+font-size:1.15rem;
+line-height:1.9;
+
+}
+
+
+
+/* Reasons */
+
+
+.reasons{
+
+display:flex;
+flex-direction:column;
+gap:15px;
+
+}
+
+
+.reason{
+
+background:white;
+padding:20px;
+border-radius:20px;
+cursor:pointer;
+box-shadow:0 8px 20px rgba(120,40,90,.12);
+transition:.3s;
+font-size:1.1rem;
+
+}
+
+
+.reason:hover{
+
+transform:translateY(-5px);
+
+}
+
+
+.reason span{
+
+display:none;
+margin-top:15px;
+line-height:1.7;
+
+}
+
+
+.reason.open span{
+
+display:block;
+animation:fade .5s;
+
+}
+
+
+
+/* Petals */
+
+.petal{
+
+position:fixed;
+top:-20px;
+font-size:22px;
+animation:fall 9s linear forwards;
+
+}
+
+
+@keyframes fall{
+
+to{
+
+transform:translateY(110vh) rotate(360deg);
+
+}
+
+}
+
+
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:translateY(15px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+
+
+@media(max-width:600px){
+
+#intro h1{
+
+font-size:2.2rem;
+
+}
+
+.card{
+
+padding:25px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="bow">
+🎀
+</div>
+
+
+<section id="intro">
+
+<h1>
+💖 Happy National Girlfriend's Day 💖
+</h1>
+
+
+<p>
+Azeneth... I made something special just for you.
+</p>
+
+
+<button onclick="openHeart()">
+❤️ Open My Heart
+</button>
+
+
+</section>
+
+
+
+<section id="main">
+
+
+<div class="card">
+
+<h2>
+Happy National Girlfriend's Day, Azeneth 💕
+</h2>
+
+
+<p class="love">
+
+To the best girlfriend in the world...
+
+<br><br>
+
+Thank you for bringing happiness and light back into my life.
+
+Thank you for being my best friend, my comfort, and someone I can always be myself around.
+
+<br><br>
+
+You have brought so much joy into my life. I’m grateful for every laugh, every conversation, and every moment we share.
+
+<br><br>
+
+Your smile, your kindness, and your heart mean more to me than words can explain.
+
+<br><br>
+
+I hope you always remember how special you are and how loved you are.
+
+<br><br>
+
+I love you so much, Azeneth ❤️
+
+<br><br>
+
+— Leo ❤️
+
+</p>
+
+
+</div>
+<div class="card">
+
+<h2>
+✨ 6 Reasons I Love You ✨
+</h2>
+
+<p class="love">
+Tap each love note 💌
+</p>
+
+
+<div class="reasons">
+
+
+<div class="reason" onclick="openReason(this)">
+💌 Reason #1
+<span>
+Your beautiful smile. It is one of my favorite things about you and it can make even my hardest days better.
+</span>
+</div>
+
+
+<div class="reason" onclick="openReason(this)">
+💌 Reason #2
+<span>
+The way you make me laugh and how you make even the simplest moments feel special.
+</span>
+</div>
+
+
+<div class="reason" onclick="openReason(this)">
+💌 Reason #3
+<span>
+Your caring heart and the love you show to the people around you.
+</span>
+</div>
+
+
+<div class="reason" onclick="openReason(this)">
+💌 Reason #4
+<span>
+The way I can be myself around you and feel comfortable being exactly who I am.
+</span>
+</div>
+
+
+<div class="reason" onclick="openReason(this)">
+💌 Reason #5
+<span>
+The memories we make together and the happiness you bring into my life.
+</span>
+</div>
+
+
+<div class="reason" onclick="openReason(this)">
+💌 Reason #6
+<span>
+Because you are Azeneth. My best friend, my love, and someone I am so grateful to have in my life.
+</span>
+</div>
+
+
+</div>
+
+</div>
+
+
+
+<div class="card">
+
+<h2>
+🌙 One More Thing...
+</h2>
+
+
+<button onclick="showSecret()">
+❤️ Open My Final Surprise
+</button>
+
+
+<p id="secret" class="love"></p>
+
+
+</div>
+
+
+
+</section>
+
+
+
+<script>
+
+
+function openHeart(){
+
+document.getElementById("intro").style.display="none";
+
+document.getElementById("main").style.display="block";
+
+startPetals();
+
+}
+
+
+
+
+function openReason(card){
+
+card.classList.toggle("open");
+
+}
+
+
+
+
+
+function showSecret(){
+
+document.getElementById("secret").innerHTML =
+
+`
+If I could choose again...
+
+<br><br>
+
+I would still choose you.
+
+<br><br>
+
+Every single time.
+
+<br><br>
+
+Thank you for bringing so much happiness into my life.
+
+<br><br>
+
+Happy National Girlfriend's Day, Azeneth ❤️
+
+<br><br>
+
+I love you forever.
+
+`;
+
+}
+
+
+
+
+/* Subtle petals */
+
+
+function startPetals(){
+
+
+setInterval(()=>{
+
+
+let petal=document.createElement("div");
+
+
+petal.className="petal";
+
+petal.innerHTML="🌸";
+
+
+petal.style.left=Math.random()*100+"vw";
+
+
+document.body.appendChild(petal);
+
+
+
+setTimeout(()=>{
+
+petal.remove();
+
+},9000);
+
+
+
+},1500);
+
+
+
+}
+
+
+
+/* Sparkle trail */
+
+
+document.addEventListener("mousemove",function(e){
+
+
+let sparkle=document.createElement("div");
+
+
+sparkle.className="sparkle";
+
+sparkle.innerHTML="✨";
+
+
+sparkle.style.left=e.pageX+"px";
+
+sparkle.style.top=e.pageY+"px";
+
+
+document.body.appendChild(sparkle);
+
+
+
+setTimeout(()=>{
+
+sparkle.remove();
+
+},800);
+
+
+
+});
+
+
+
+</script>
+
+
+
+</body>
+
+</html>
